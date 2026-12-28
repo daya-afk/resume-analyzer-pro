@@ -1,0 +1,3 @@
+# Installs everything for backend + frontend in one go:  pip install -r requirements.txt
+-r backend/requirements.txt
+-r frontend/requirements.txt
